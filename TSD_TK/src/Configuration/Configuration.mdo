@@ -344,6 +344,8 @@
   <constants>Constant.ИспользоватьПрийомПеремещенияНов</constants>
   <constants>Constant.ИспользоватьПечатьРеестраНов</constants>
   <constants>Constant.ИспользоватьЗаказПоставщикуНов</constants>
+  <constants>Constant.ИспользоватьИнвентаризацияСписок</constants>
+  <constants>Constant.ИспользоватьПриемТоваровРЦ</constants>
   <commonForms>CommonForm.ФормаНастройкиУниверсальныйДрайвер</commonForms>
   <commonForms>CommonForm.РедактированиеСкидки</commonForms>
   <commonForms>CommonForm.РедактированиеАдреса</commonForms>
