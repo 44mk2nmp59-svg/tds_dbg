@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8955b102-dd33-4bae-9c00-e5c4442eadf0">
+  <producedTypes>
+    <managerType typeId="a9a120d6-6684-4f33-9060-93b12b328668" valueTypeId="dec9ea36-90b6-4e98-803f-ead728009e1b"/>
+    <valueManagerType typeId="b81063ca-7edd-46a4-bcb0-48adbb24a016" valueTypeId="0a095d2d-3ba2-4fe7-ace5-4cf895537907"/>
+    <valueKeyType typeId="e1cca8b0-75dd-4076-bcc7-ca4f63cd2557" valueTypeId="488ed1b6-8262-4a10-9474-f0ee7fffbe01"/>
+  </producedTypes>
+  <name>ИспользоватьИнвентаризацияСписок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать инвентаризация список</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

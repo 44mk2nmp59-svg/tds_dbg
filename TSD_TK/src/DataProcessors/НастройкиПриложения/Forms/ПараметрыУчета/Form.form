@@ -229,6 +229,44 @@
     <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
   </items>
   <items xsi:type="form:FormField">
+    <name>ИспользоватьПриемТоваровРЦ</name>
+    <id>174</id>
+    <title>
+      <key>ru</key>
+      <value>Прием товаров</value>
+    </title>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>ИспользоватьПриемТоваровРЦ</segments>
+    </dataPath>
+    <titleLocation>Right</titleLocation>
+    <extendedTooltip>
+      <name>ИспользоватьПриемТоваровРЦРасширеннаяПодсказка</name>
+      <id>176</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>ИспользоватьПриемТоваровРЦКонтекстноеМеню</name>
+      <id>175</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>CheckBoxField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
+  </items>
+  <items xsi:type="form:FormField">
     <name>ИспользоватьПриемТоваровНов</name>
     <id>159</id>
     <visible>true</visible>
@@ -567,6 +605,44 @@
     <contextMenu>
       <name>ИспользоватьФотоКонтекстноеМеню</name>
       <id>131</id>
+      <autoFill>true</autoFill>
+    </contextMenu>
+    <type>CheckBoxField</type>
+    <editMode>Enter</editMode>
+    <showInHeader>true</showInHeader>
+    <headerHorizontalAlign>Left</headerHorizontalAlign>
+    <showInFooter>true</showInFooter>
+    <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
+  </items>
+  <items xsi:type="form:FormField">
+    <name>ИспользоватьИнвентаризацияСписок</name>
+    <id>171</id>
+    <title>
+      <key>ru</key>
+      <value>Инвентаризация список</value>
+    </title>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <dataPath xsi:type="form:DataPath">
+      <segments>ИспользоватьИнвентаризацияСписок</segments>
+    </dataPath>
+    <titleLocation>Right</titleLocation>
+    <extendedTooltip>
+      <name>ИспользоватьИнвентаризацияСписокРасширеннаяПодсказка</name>
+      <id>173</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <contextMenu>
+      <name>ИспользоватьИнвентаризацияСписокКонтекстноеМеню</name>
+      <id>172</id>
       <autoFill>true</autoFill>
     </contextMenu>
     <type>CheckBoxField</type>
@@ -1659,7 +1735,7 @@
     <name>ИспользоватьИнвентаризациюТоваров</name>
     <title>
       <key>ru</key>
-      <value>Инвентаризацию товаров</value>
+      <value>Инвентаризация товаров</value>
     </title>
     <id>29</id>
     <valueType>
@@ -2666,6 +2742,78 @@
       <value>Заказ поставщику</value>
     </title>
     <id>70</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <savedData>true</savedData>
+  </attributes>
+  <attributes>
+    <name>ИспользоватьИнвентаризацияСписок</name>
+    <title>
+      <key>ru</key>
+      <value>Использовать инвентаризация список</value>
+    </title>
+    <id>71</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <savedData>true</savedData>
+  </attributes>
+  <attributes>
+    <name>ИспользоватьИнвентаризацияСписокФО</name>
+    <title>
+      <key>ru</key>
+      <value>Использовать инвентаризация список ФО</value>
+    </title>
+    <id>72</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <savedData>true</savedData>
+  </attributes>
+  <attributes>
+    <name>ИспользоватьПриемТоваровРЦ</name>
+    <title>
+      <key>ru</key>
+      <value>Прием товаров РЦ</value>
+    </title>
+    <id>73</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <savedData>true</savedData>
+  </attributes>
+  <attributes>
+    <name>ИспользоватьПриемТоваровРЦФО</name>
+    <title>
+      <key>ru</key>
+      <value>Прием товаров РЦ</value>
+    </title>
+    <id>74</id>
     <valueType>
       <types>Boolean</types>
     </valueType>

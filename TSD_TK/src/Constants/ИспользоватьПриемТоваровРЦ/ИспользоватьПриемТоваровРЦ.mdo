@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5512f31c-9111-4977-a4cb-c132a554d33a">
+  <producedTypes>
+    <managerType typeId="a60b2cab-5b82-4717-b2da-f5e639bd2a97" valueTypeId="5e791606-c358-4420-8615-f151c7ea444a"/>
+    <valueManagerType typeId="2fa2e06a-7cc9-46e8-ab19-13c05d810b1d" valueTypeId="babed215-4e3e-40a2-b880-f10c19f2e208"/>
+    <valueKeyType typeId="5338f724-ef05-4a9e-a7bc-dc908ca8f63d" valueTypeId="900ea04b-4a5b-4651-b220-45e88cefd7c5"/>
+  </producedTypes>
+  <name>ИспользоватьПриемТоваровРЦ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать прием товаров РЦ</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
