@@ -349,6 +349,13 @@
         <value>35</value>
       </code>
     </items>
+    <items id="4d8c2fb6-c5dd-4046-bbb0-e149065454d4">
+      <name>ФотоГенератора</name>
+      <description>Фото генератора</description>
+      <code xsi:type="core:NumberValue">
+        <value>36</value>
+      </code>
+    </items>
   </predefined>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
