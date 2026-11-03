@@ -650,6 +650,7 @@
           <key>ru</key>
           <value>Журнал документів</value>
         </title>
+        <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
@@ -683,6 +684,7 @@
         <toolTipRepresentation>None</toolTipRepresentation>
         <representationInContextMenu>Auto</representationInContextMenu>
       </items>
+      <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
