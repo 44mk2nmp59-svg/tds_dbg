@@ -570,6 +570,54 @@
       <maxValue xsi:type="core:UndefinedValue"/>
       <fillValue xsi:type="core:StringValue"/>
     </attributes>
+    <attributes uuid="8589fcb3-5d09-4df2-9f4e-8892d66a4c44">
+      <name>НомерСтелажа</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номер стелажа</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="c4bb599e-ba6b-4b8c-bf03-d9a672c150c1">
+      <name>НомерПолки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номер полки</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="f21ce8d1-0387-4a06-b0f1-71ec375dd21a">
+      <name>ПорядокНаПолки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Порядок на полки</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
   </tabularSections>
   <tabularSections uuid="197a5a15-bc17-4070-88bc-60d98f981d2f">
     <producedTypes>
