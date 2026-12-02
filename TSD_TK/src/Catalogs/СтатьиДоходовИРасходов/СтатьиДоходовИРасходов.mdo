@@ -31,44 +31,51 @@
   <predefined>
     <items id="57c90627-10f6-40ea-94a4-2c2736b2f894">
       <name>КомпенсацияПоставщиком</name>
-      <description>Компенсация поставщиком</description>
+      <description>Компенсація постачальником</description>
       <code xsi:type="core:StringValue">
         <value>YY000562</value>
       </code>
     </items>
     <items id="0aacea66-b05b-40a9-99a7-4e399387da8e">
       <name>НеКондиция</name>
-      <description>Не кондиция</description>
+      <description>Некондиція</description>
       <code xsi:type="core:StringValue">
         <value>YY000497</value>
       </code>
     </items>
     <items id="6cc82e67-592c-4813-a93b-8c4f07522e0b">
       <name>СписаниеОвощейИФруктов</name>
-      <description>Списание овощей и фруктов</description>
+      <description>Списання овочів та фруктів</description>
       <code xsi:type="core:StringValue">
         <value>YY000496</value>
       </code>
     </items>
     <items id="a590ea25-a231-4536-a059-a54c70f9083a">
       <name>СписаниеПродукцииПроизводства</name>
-      <description>Списание продукции производства</description>
+      <description>Списання продукції виробництва</description>
       <code xsi:type="core:StringValue">
         <value>YY000565</value>
       </code>
     </items>
     <items id="df817987-0663-48bd-9258-83bb9a3d2595">
       <name>СписаниеСопутствующихОтходов</name>
-      <description>Списание сопутствующих отходов</description>
+      <description>Списання супутніх відходів</description>
       <code xsi:type="core:StringValue">
         <value>YY000488</value>
       </code>
     </items>
     <items id="837a7efc-f962-4416-9bc0-f18f1e7fba5e">
       <name>ХозНужды</name>
-      <description>Хоз нужды</description>
+      <description>Госп. потреби</description>
       <code xsi:type="core:StringValue">
         <value>YY000437</value>
+      </code>
+    </items>
+    <items id="16735916-04aa-4d34-b22a-043e58cf4c24">
+      <name>Бой</name>
+      <description>Бій</description>
+      <code xsi:type="core:StringValue">
+        <value>YY000502</value>
       </code>
     </items>
   </predefined>
