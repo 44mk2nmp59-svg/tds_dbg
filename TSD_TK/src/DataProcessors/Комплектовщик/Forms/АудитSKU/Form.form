@@ -204,6 +204,86 @@
     <placementArea>UserCmds</placementArea>
     <representationInContextMenu>Auto</representationInContextMenu>
   </items>
+  <items xsi:type="form:FormGroup">
+    <name>ГруппаДанныеSKU</name>
+    <id>18</id>
+    <items xsi:type="form:FormField">
+      <name>ДанныеТовара</name>
+      <id>36</id>
+      <title>
+        <key>ru</key>
+        <value>відскануйте товар</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>ДанныеТовара</segments>
+      </dataPath>
+      <titleLocation>None</titleLocation>
+      <toolTip>
+        <key>ru</key>
+        <value>відскануйте товар</value>
+      </toolTip>
+      <toolTipRepresentation>ShowTop</toolTipRepresentation>
+      <extendedTooltip>
+        <name>ДанныеТовараРасширеннаяПодсказка</name>
+        <id>38</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>ДанныеТовараКонтекстноеМеню</name>
+        <id>37</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>LabelField</type>
+      <verticalAlign>Top</verticalAlign>
+      <editMode>Enter</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:LabelFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <horizontalStretch>true</horizontalStretch>
+        <verticalStretch>true</verticalStretch>
+      </extInfo>
+    </items>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Группа данные SKU</value>
+    </title>
+    <extendedTooltip>
+      <name>ГруппаДанныеSKUРасширеннаяПодсказка</name>
+      <id>19</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>AlwaysHorizontal</group>
+      <behavior>Auto</behavior>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
   <autoCommandBar>
     <name>ФормаКоманднаяПанель</name>
     <id>-1</id>
@@ -272,7 +352,6 @@
   <allowFormCustomize>true</allowFormCustomize>
   <enabled>true</enabled>
   <showTitle>true</showTitle>
-  <showCloseButton>true</showCloseButton>
   <attributes>
     <name>Объект</name>
     <id>1</id>
@@ -356,17 +435,14 @@
     </edit>
   </attributes>
   <attributes>
-    <name>НомерСтрокиДляПодсветки</name>
+    <name>ПользовательИнициализирован</name>
     <title>
       <key>ru</key>
-      <value>Номер строки для подсветки</value>
+      <value>Инициализирован</value>
     </title>
-    <id>6</id>
+    <id>7</id>
     <valueType>
-      <types>Number</types>
-      <numberQualifiers>
-        <precision>10</precision>
-      </numberQualifiers>
+      <types>Boolean</types>
     </valueType>
     <view>
       <common>true</common>
@@ -376,14 +452,14 @@
     </edit>
   </attributes>
   <attributes>
-    <name>ПользовательИнициализирован</name>
+    <name>ДанныеТовара</name>
     <title>
       <key>ru</key>
-      <value>Инициализирован</value>
+      <value>Данные товара</value>
     </title>
-    <id>7</id>
+    <id>10</id>
     <valueType>
-      <types>Boolean</types>
+      <types>FormattedString</types>
     </valueType>
     <view>
       <common>true</common>
@@ -425,48 +501,6 @@
       </handler>
     </action>
     <currentRowUse>DontUse</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>ОчиститьТЕ</name>
-    <title>
-      <key>ru</key>
-      <value>Очистити ТО</value>
-    </title>
-    <id>3</id>
-    <toolTip>
-      <key>ru</key>
-      <value>Очистити ТО</value>
-    </toolTip>
-    <use>
-      <common>true</common>
-    </use>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ОчиститьТЕ</name>
-      </handler>
-    </action>
-    <currentRowUse>Auto</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>ПроверкаPKG</name>
-    <title>
-      <key>ru</key>
-      <value>Проверка PKG</value>
-    </title>
-    <id>4</id>
-    <toolTip>
-      <key>ru</key>
-      <value>Проверка PKG</value>
-    </toolTip>
-    <use>
-      <common>true</common>
-    </use>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ПроверкаPKG</name>
-      </handler>
-    </action>
-    <currentRowUse>Auto</currentRowUse>
   </formCommands>
   <commandInterface>
     <navigationPanel/>
