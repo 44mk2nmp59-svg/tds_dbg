@@ -1215,6 +1215,15 @@
                   <value>Catalog.СтатьиДоходовИРасходов.ХозНужды</value>
                 </value>
               </choiceList>
+              <choiceList>
+                <presentation>
+                  <key>ru</key>
+                  <value>Бій</value>
+                </presentation>
+                <value xsi:type="core:ReferenceValue">
+                  <value>Catalog.СтатьиДоходовИРасходов.Бой</value>
+                </value>
+              </choiceList>
               <heightControlVariant>ByContent</heightControlVariant>
               <choiceHistoryOnInput>DontUse</choiceHistoryOnInput>
             </extInfo>
