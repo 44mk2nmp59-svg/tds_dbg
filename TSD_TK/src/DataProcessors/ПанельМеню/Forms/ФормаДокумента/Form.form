@@ -9280,6 +9280,23 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ЗаписыватьАктуальныеЦенники</name>
+    <title>
+      <key>ru</key>
+      <value>Записывать актуальные ценники</value>
+    </title>
+    <id>83</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>Сканировать</name>
     <title>
