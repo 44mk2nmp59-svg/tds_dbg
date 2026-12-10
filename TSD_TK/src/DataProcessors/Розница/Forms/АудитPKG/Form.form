@@ -1737,6 +1737,26 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>RequestUID</name>
+    <title>
+      <key>ru</key>
+      <value>Request UID</value>
+    </title>
+    <id>18</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>АктивироватьСканер</name>
     <title>
